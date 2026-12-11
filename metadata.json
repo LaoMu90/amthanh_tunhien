@@ -1,0 +1,6 @@
+{
+  "name": "Mưa Studio",
+  "description": "Phòng thu tổng hợp và xuất file âm thanh tiếng mưa chất lượng cao định dạng WAV với các lớp âm thanh tùy chỉnh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
